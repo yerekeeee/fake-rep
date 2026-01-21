@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini RPG Web</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1>🔮 INFINITE QUEST</h1>
+            <button id="restart-btn" class="restart-btn">Начать заново</button>
+        </header>
+
+        <div id="chat-box" class="chat-box">
+            <div class="message system">
+                <p>Загрузка мира... Пожалуйста, подождите.</p>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div id="options-container" class="options-container"></div>
+
+            <div class="input-group">
+                <input type="text" id="user-input" placeholder="Или напишите своё действие..." autocomplete="off">
+                <button id="send-btn">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
